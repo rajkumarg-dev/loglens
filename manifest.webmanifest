@@ -1,0 +1,18 @@
+{
+ "name": "LogLens",
+ "short_name": "LogLens",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#070d1a",
+ "theme_color": "#0ea5e9",
+ "description": "Free developer tool: paste application logs to count ERROR/WARN/INFO lines, group repeated patterns with numbers, emails and tokens masked, and copy a ticket-ready summary \u2014 analysis runs only in your browser.",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
